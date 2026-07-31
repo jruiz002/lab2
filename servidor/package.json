@@ -1,0 +1,15 @@
+{
+  "name": "servidor-bancario",
+  "version": "1.0.0",
+  "description": "Servidor Bancario – Lab 2 Redes CC3067 (Universidad del Valle de Guatemala)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev":   "node server.js"
+  },
+  "author": "Gerardo Fernández",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
